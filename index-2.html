@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Equipo Priscilla Castillo · Accesos Legislativos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1f3552">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Castillo">
+<style>
+  :root{
+    --ink:#16243a; --ink2:#1f3552;
+    --bg:#e9edf2; --card:#ffffff;
+    --teal:#0f766e; --blue:#1e3a5f; --amber:#d98324;
+    --yellow:#c9941f; --pink:#c2447a; --red:#c23b3b; --green:#2f8f4e;
+    --rk-castillo:#1e3a5f; --rk-ceredon:#0f766e; --rk-munoz:#c2447a;
+    --rk-valdes:#c9941f;   --rk-guzman:#7a4fc2;  --rk-moreno:#c23b3b;
+    --rk-verdugo:#16a34a;
+    --text:#2b3a4f; --muted:#7c8aa0; --line:#dde3ec;
+    --shadow:0 1px 3px rgba(22,36,58,.07), 0 10px 30px rgba(22,36,58,.06);
+    --drive-accent:#1a73e8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+  a{text-decoration:none;color:inherit}
+  .masthead{background:radial-gradient(120% 140% at 85% -10%,#243a5c 0%,transparent 55%),linear-gradient(180deg,var(--ink) 0%,var(--ink2) 100%);color:#fff;padding:44px 24px 38px;position:relative;overflow:hidden}
+  .masthead::after{content:"";position:absolute;left:24px;right:24px;bottom:0;height:3px;background:linear-gradient(90deg,var(--amber) 0%,var(--amber) 64px,transparent 64px)}
+  .mast-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  .mast-left{flex:1;min-width:0}
+  .mast-right{display:flex;align-items:center;flex-shrink:0}
+  .mast-row{display:flex;align-items:center;gap:18px}
+  .mast-photo{width:60px;height:60px;border-radius:50%;flex-shrink:0;object-fit:cover;object-position:center top;border:2px solid rgba(255,255,255,.55);box-shadow:0 4px 14px rgba(0,0,0,.22)}
+  @media(max-width:640px){.mast-photo{width:48px;height:48px}}
+  .eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#9fb4d0;margin-bottom:10px}
+  .mast-title{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:clamp(28px,6vw,46px);line-height:1.02;letter-spacing:-.01em;color:#fff}
+  .mast-sub{margin-top:12px;font-size:14.5px;color:#b9c7dc;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+  .mast-sub .dot{width:4px;height:4px;border-radius:50%;background:#52688a}
+  .pill{display:inline-block;border:1px solid #3a5079;color:#cdd9ea;border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:500}
+  .layout{flex:1;max-width:1180px;width:100%;margin:0 auto;padding:34px 24px 8px;display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start}
+  @media(max-width:980px){.layout{grid-template-columns:1fr}}
+  .section-label{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:8px 2px 16px}
+  .section-label::after{content:"";flex:1;height:1px;background:var(--line)}
+  .section-label.mt{margin-top:30px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;display:flex;flex-direction:column;box-shadow:var(--shadow);border-left:4px solid var(--accent,var(--teal));transition:transform .18s ease,box-shadow .18s ease;outline:none}
+  .card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 4px 10px rgba(22,36,58,.10),0 18px 40px rgba(22,36,58,.12)}
+  .card-top{display:flex;align-items:center;gap:13px;margin-bottom:13px}
+  .icon{width:42px;height:42px;border-radius:11px;flex-shrink:0;display:grid;place-items:center;background:var(--accent,var(--teal))}
+  .icon svg{width:22px;height:22px;stroke:#fff;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:16.5px;font-weight:700;color:var(--ink);letter-spacing:-.01em;line-height:1.2}
+  .card p{font-size:13.5px;color:var(--muted);margin-top:1px}
+  .card .desc{font-size:13.5px;color:var(--text);margin-bottom:16px}
+  .card .open{margin-top:auto;display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--accent,var(--teal))}
+  .card .open svg{width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .drive-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+  .drive-card h3{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:19px;color:var(--ink);letter-spacing:-.01em;margin-bottom:4px}
+  .drive-card .drive-sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+  .drive-card .desc{font-size:13.5px;color:var(--text);margin-bottom:14px}
+  .drive-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;font-size:13px;font-weight:600;color:var(--drive-accent)}
+  .drive-link svg{width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow);position:sticky;top:24px}
+  @media(max-width:980px){.panel{position:static}}
+  .panel-head h3{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:19px;color:var(--ink);letter-spacing:-.01em}
+  .panel-head p{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.5}
+  .rank-list{margin-top:18px;display:flex;flex-direction:column;gap:14px}
+  .rank-item{display:flex;flex-direction:column;gap:6px}
+  .rank-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .rank-name{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--ink)}
+  .rank-name .dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
+  .rank-name .you{font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--ink2);border-radius:5px;padding:1px 6px;margin-left:2px}
+  .rank-count{font-size:13.5px;font-weight:700;color:var(--text);font-variant-numeric:tabular-nums}
+  .rank-track{height:8px;border-radius:6px;background:var(--bg);overflow:hidden}
+  .rank-fill{height:100%;border-radius:6px;transition:width .5s ease}
+  .panel-foot{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);line-height:1.6}
+  .ranking-link{display:inline-flex;align-items:center;gap:5px;margin-top:10px;font-size:12px;font-weight:600;color:var(--blue)}
+  .ranking-link svg{width:13px;height:13px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  footer{max-width:1180px;margin:0 auto;width:100%;padding:26px 24px 34px;margin-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
+  footer b{color:var(--text);font-weight:600}
+  @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:focus-visible{transform:none}.rank-fill{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="mast-inner">
+    <div class="mast-left">
+      <div class="mast-row">
+        <div>
+          <div class="eyebrow">Equipo Legislativo</div>
+          <div class="mast-title">Priscilla Castillo</div>
+        </div>
+      </div>
+      <div class="mast-sub">
+        <span class="pill">Diputada</span>
+        <span>Distrito 17</span><span class="dot"></span>
+        <span>Región del Maule</span><span class="dot"></span>
+        <span>Partido Demócrata Cristiano</span>
+      </div>
+    </div>
+    <div class="mast-right">
+      <img class="mast-photo" src="data:image/jpeg;base64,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" alt="Foto de la diputada Priscilla Castillo">
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <main>
+    <div class="section-label">Sala de la Cámara</div>
+    <div class="grid">
+
+      <a class="card" style="--accent:var(--yellow)" href="https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 13h2M14 13h2M8 17h2M14 17h2"/></svg></span>
+          <div><h3>Tabla Semanal</h3><p>Orden del día de la semana</p></div>
+        </div>
+        <div class="desc">Los proyectos y materias agendados para las sesiones de Sala de la semana en curso.</div>
+        <span class="open">Abrir en camara.cl <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+
+      <a class="card" style="--accent:var(--pink)" href="https://www.camara.cl/sala/default.aspx" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="12" cy="15" r="2.4"/></svg></span>
+          <div><h3>Tabla del día</h3><p>Sesión más cercana</p></div>
+        </div>
+        <div class="desc">El trabajo en Sala de la sesión vigente: orden del día, cuenta y documentos sobre tabla.</div>
+        <span class="open">Abrir en camara.cl <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+
+    </div>
+
+    <div class="section-label mt">Citaciones de Comisiones</div>
+    <div class="grid">
+
+      <a class="card" style="--accent:var(--red)" href="https://www.camara.cl/legislacion/comisiones/citaciones.aspx?prmID=3310&prmIdTipo=2101" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="icon"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M3 15h18M9 3v18"/></svg></span>
+          <div><h3>Comisión de Economía</h3><p>Economía, Fomento y Turismo</p></div>
+        </div>
+        <div class="desc">Citaciones de la Comisión: fecha de la próxima sesión y tabla de materias a tratar.</div>
+        <span class="open">Abrir en camara.cl <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+
+      <a class="card" style="--accent:var(--green)" href="https://www.camara.cl/legislacion/comisiones/citaciones.aspx?prmID=3307&prmIdTipo=2101" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+          <div><h3>Comisión de Hacienda</h3><p>Hacienda y Presupuesto</p></div>
+        </div>
+        <div class="desc">Citaciones de la Comisión: fecha de la próxima sesión y tabla de materias a tratar.</div>
+        <span class="open">Abrir en camara.cl <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+
+    </div>
+
+    <div class="section-label mt">Actividad Legislativa</div>
+    <div class="grid">
+
+      <a class="card" style="--accent:var(--blue)" href="https://www.camara.cl/diputados/detalle/mociones.aspx?prmId=1196" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="icon"><svg viewBox="0 0 24 24"><path d="M9 2h6l1 4H8l1-4Z"/><path d="M7 6h10l1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L7 6Z"/><path d="M10 11h4M10 15h4"/></svg></span>
+          <div><h3>Mociones</h3><p>Proyectos de ley de Castillo</p></div>
+        </div>
+        <div class="desc">Listado oficial de mociones presentadas por la diputada Priscilla Castillo en la Cámara.</div>
+        <span class="open">Abrir en camara.cl <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+
+    </div>
+
+    <div class="section-label mt">Documentos y Minutas</div>
+    <div class="drive-card">
+      <h3>Minutas y Proyectos de Ley</h3>
+      <div class="drive-sub">Documentos de trabajo de la diputada</div>
+      <p class="desc">Todas las minutas y proyectos de ley preparados por el equipo, organizados en Google Drive.</p>
+      <a href="https://drive.google.com/drive/folders/15LRWcZB13qHlK2SF4oBM2M3zTREsAt7A" target="_blank" rel="noopener"
+         style="display:flex;align-items:center;gap:16px;padding:18px 20px;background:#f8faff;border:1.5px solid #dde3ec;border-radius:12px;text-decoration:none;color:inherit;transition:box-shadow .18s ease;"
+         onmouseover="this.style.boxShadow='0 4px 14px rgba(30,58,95,.12)'"
+         onmouseout="this.style.boxShadow='none'">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="8" fill="#E8F0FE"/><path d="M14 26l5-8.66h10L24 26H14z" fill="#4285F4"/><path d="M11 21l5-8.66 5 8.66H11z" fill="#0F9D58"/><path d="M24 17.34L29 26H19l5-8.66z" fill="#FBBC04"/></svg>
+        <div>
+          <div style="font-weight:700;font-size:14.5px;color:#16243a">Carpeta de documentos en Google Drive</div>
+          <div style="font-size:12.5px;color:#7c8aa0;margin-top:2px">Minutas, proyectos de ley y documentos de trabajo</div>
+        </div>
+        <svg style="margin-left:auto;flex-shrink:0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7c8aa0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+      <a class="drive-link" href="https://drive.google.com/drive/folders/15LRWcZB13qHlK2SF4oBM2M3zTREsAt7A" target="_blank" rel="noopener">
+        Abrir carpeta completa en Google Drive
+        <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+
+  </main>
+
+  <aside class="panel" aria-label="Ranking de mociones del Distrito 17">
+    <div class="panel-head">
+      <h3>Mociones · Distrito 17</h3>
+      <p>Proyectos de ley presentados por cada diputado/a en el período 2026–2030.</p>
+    </div>
+    <div class="rank-list" id="rankList"></div>
+    <div class="panel-foot">
+      Fuente: Cámara de Diputadas y Diputados de Chile (camara.cl). Se actualiza automáticamente una vez al día.
+      <div id="rankFecha" style="margin-top:4px;font-weight:600"></div>
+      <a class="ranking-link" href="https://equipo-patricio-pinilla.vercel.app/ranking.html" target="_blank" rel="noopener">
+        Ver ranking general (155 diputados) →
+        <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <div>Los accesos abren las páginas oficiales de la <b>Cámara de Diputadas y Diputados de Chile</b> (camara.cl), que se actualizan en tiempo real. Esta página solo enlaza esas fuentes.</div>
+  <div style="margin-top:10px">Sitio creado por el <b>Equipo de la Diputada Priscilla Castillo Gerli</b>.</div>
+</footer>
+
+<script>
+  const IDS_DISTRITO_17 = {
+    1184: "Roberto Celedón",
+    1196: "Priscilla Castillo",
+    1229: "Javier Muñoz",
+    1258: "Guillermo Valdés",
+    1132: "Jorge Guzmán",
+    1150: "Benjamín Moreno",
+    915:  "Germán Verdugo",
+  };
+
+  const COLOR_POR_NOMBRE = {
+    "Roberto Celedón":    "var(--rk-ceredon)",
+    "Priscilla Castillo": "var(--rk-castillo)",
+    "Javier Muñoz":       "var(--rk-munoz)",
+    "Guillermo Valdés":   "var(--rk-valdes)",
+    "Jorge Guzmán":       "var(--rk-guzman)",
+    "Benjamín Moreno":    "var(--rk-moreno)",
+    "Germán Verdugo":     "var(--rk-verdugo)",
+  };
+
+  const RESPALDO = Object.values(IDS_DISTRITO_17).map(n => ({nombre:n, mociones:0}));
+
+  function renderRanking(data, actualizado) {
+    const ord = [...data].sort((a,b) => b.mociones - a.mociones);
+    const max = Math.max(...ord.map(d => d.mociones), 1);
+    document.getElementById("rankList").innerHTML = ord.map(d => {
+      const color = COLOR_POR_NOMBRE[d.nombre] || "var(--muted)";
+      const esCastillo = d.nombre === "Priscilla Castillo";
+      return `<div class="rank-item">
+        <div class="rank-row">
+          <span class="rank-name">
+            <span class="dot" style="background:${color}"></span>
+            ${d.nombre}
+            ${esCastillo ? '<span class="you">Nuestra diputada</span>' : ""}
+          </span>
+          <span class="rank-count">${d.mociones}</span>
+        </div>
+        <div class="rank-track">
+          <div class="rank-fill" style="width:${(d.mociones/max*100).toFixed(0)}%;background:${color}"></div>
+        </div>
+      </div>`;
+    }).join("");
+    const el = document.getElementById("rankFecha");
+    if (el && actualizado) {
+      el.textContent = "Última actualización: " + new Date(actualizado).toLocaleDateString("es-CL", {day:"numeric",month:"long",year:"numeric"});
+    }
+  }
+
+  async function cargarRanking() {
+    try {
+      const resp = await fetch("https://equipo-patricio-pinilla.vercel.app/api/ranking");
+      const data = await resp.json();
+      if (!data?.ranking || data.error) throw new Error("Sin datos");
+      const d17 = data.ranking
+        .filter(d => IDS_DISTRITO_17[d.id])
+        .map(d => ({nombre: IDS_DISTRITO_17[d.id], mociones: d.mociones}));
+      if (d17.length > 0) renderRanking(d17, data.actualizado);
+      else throw new Error("Sin datos del Distrito 17");
+    } catch(e) {
+      renderRanking(RESPALDO, null);
+    }
+  }
+
+  cargarRanking();
+</script>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+    });
+  }
+</script>
+
+</body>
+</html>
